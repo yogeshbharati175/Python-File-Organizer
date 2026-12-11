@@ -59,6 +59,4 @@ Test the program with a sample folder containing unimportant files first. The to
 - Input validation
 - Exception handling
 
-## Author
 
-Add your name here.
